@@ -1,0 +1,15 @@
+# Binaries
+build/
+*.AppImage
+ava
+usb-writer
+appimagetool-x86_64.AppImage
+runtime-x86_64
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
